@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9fbfd;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+.topo {
+    background-color: #242424;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.topo-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card-info {
+    background-color: #fff;
+    color: #333;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Barra de Ações */
+.barra-acoes {
+    background-color: #fff;
+    border-bottom: 1px solid #e1e8ed;
+    padding: 20px 0;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-verde {
+    background-color: #2ecc71;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-verde:hover {
+    background-color: #27ae60;
+}
+
+.btn-branco {
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccd6dd;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid #ccd6dd;
+    border-radius: 4px;
+    margin-top: 5px;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f1f5f9;
+}
+
+/* Grid Principal */
+.grid-principal {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    margin-top: 40px;
+    margin-bottom: 60px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+
+.objetivos ul {
+    margin-left: 20px;
+    margin-bottom: 40px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Lista de Aulas */
+.aula-item {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px 0;
+}
+
+.aula-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.aula-detalhes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-roxo {
+    background-color: #9b51e0;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-roxo:hover {
+    background-color: #823cc4;
+}
+
+.progresso, .tempo {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.aula-conteudo {
+    display: none;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Instrutor */
+.label-instrutor {
+    font-size: 11px;
+    font-weight: bold;
+    color: #64748b;
+    letter-spacing: 0.5px;
+}
+
+.instrutor-perfil {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.avatar {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+}
+
+.instrutor-perfil h3 {
+    font-size: 15px;
+    color: #1e293b;
+}
+
+.link-social {
+    font-size: 12px;
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.bio {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+    .grid-principal {
+        grid-template-columns: 1fr;
+    }
+}
